@@ -1,3 +1,10 @@
+1. [Cum denumești fișierele?](#cum-denume%C8%99ti-fi%C8%99ierele)
+1. [Cum adaugi o imagine?](#cum-adaugi-o-imagine)
+1. [Cum adaugi/modifici un artist, un spectacol, ș.a.m.d.?](#cum-adaugimodifici-un-artist-un-spectacol-%C8%99amd)
+1. [Cum schimbi ordinea artiștilor, spectacolelor, ș.a.m.d.?](#cum-schimbi-ordinea-arti%C8%99tilor-spectacolelor-%C8%99amd)
+1. [Cum muți un spectacol de la mâine la azi?](#cum-mu%C8%9Bi-un-spectacol-de-la-m%C3%A2ine-la-azi)
+1. [Cum verifici dacă un fișier JSON a fost modificat corect?](#cum-verifici-dac%C4%83-un-fi%C8%99ier-json-a-fost-modificat-corect)
+
 ### Cum denumești fișierele?
 
 După următoarele reguli:
