@@ -1,3 +1,5 @@
+# Instrucțiuni de editare conținut
+
 1. [Cum denumești fișierele?](#cum-denume%C8%99ti-fi%C8%99ierele)
 1. [Cum adaugi o imagine?](#cum-adaugi-o-imagine)
 1. [Cum adaugi/modifici un artist, un spectacol, ș.a.m.d.?](#cum-adaugimodifici-un-artist-un-spectacol-%C8%99amd)
