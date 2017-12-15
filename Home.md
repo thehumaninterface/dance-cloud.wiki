@@ -2,6 +2,7 @@
 
 1. [Cum denumești fișierele?](#cum-denume%C8%99ti-fi%C8%99ierele)
 1. [Cum adaugi o imagine?](#cum-adaugi-o-imagine)
+1. [Cum adaugi descriere la o imagine?](#cum-adaugi-descriere-la-o-imagine)
 1. [Cum adaugi/modifici un artist, un spectacol, ș.a.m.d.?](#cum-adaugimodifici-un-artist-un-spectacol-%C8%99amd)
 1. [Cum schimbi ordinea artiștilor, spectacolelor, ș.a.m.d.?](#cum-schimbi-ordinea-arti%C8%99tilor-spectacolelor-%C8%99amd)
 1. [Cum muți un spectacol de la mâine la azi?](#cum-mu%C8%9Bi-un-spectacol-de-la-m%C3%A2ine-la-azi)
@@ -29,6 +30,17 @@ După ce ai intrat în cont:
 1. [/assets/photos](https://github.com/thehumaninterface/dance-cloud/tree/master/assets/photos)
 1. Upload files (dreapta sus)
 1. Alegi unul sau mai multe fișiere
+1. Commit changes (butonul verde de jos)
+
+### Cum adaugi descriere la o imagine?
+
+După ce ai intrat în cont:
+
+1. <https://github.com/thehumaninterface/dance-cloud>
+1. [/_data/legenda.json](https://github.com/thehumaninterface/dance-cloud/blob/master/_data/legenda.json)
+1. Edit (creion dreapta sus)
+1. Adaugi numele fișierului exact așa cum este în [/assets/photos](https://github.com/thehumaninterface/dance-cloud/tree/master/assets/photos) și descrierea lângă, după formatul: `"nume_fisier": "descrierea fisierului"`. *Atenție!* între perechi fișier-descriere se adaugă o virgulă.
+1. [Verifică validitatea fișierului](#user-content-cum-verifici-dacă-un-fișier-json-a-fost-modificat-corect) înainte de salvare
 1. Commit changes (butonul verde de jos)
 
 ### Cum adaugi/modifici un artist, un spectacol, ș.a.m.d.?
