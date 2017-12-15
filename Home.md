@@ -39,9 +39,18 @@ După ce ai intrat în cont:
 1. <https://github.com/thehumaninterface/dance-cloud>
 1. [/_data/legenda.json](https://github.com/thehumaninterface/dance-cloud/blob/master/_data/legenda.json)
 1. Edit (creion dreapta sus)
-1. Adaugi numele fișierului exact așa cum este în [/assets/photos](https://github.com/thehumaninterface/dance-cloud/tree/master/assets/photos) și descrierea lângă, după formatul: `"nume_fisier": "descrierea fisierului"`. *Atenție!* între perechi fișier-descriere se adaugă o virgulă.
+1. Adaugi numele fișierului exact așa cum este în [/assets/photos](https://github.com/thehumaninterface/dance-cloud/tree/master/assets/photos) și descrierea lângă, după formatul: `"nume_fisier": "descrierea fisierului"`. **Atenție!* *între perechi fișier-descriere se adaugă o virgulă.
 1. [Verifică validitatea fișierului](#user-content-cum-verifici-dacă-un-fișier-json-a-fost-modificat-corect) înainte de salvare
 1. Commit changes (butonul verde de jos)
+
+Exemplu:
+
+```
+{
+  "1. Portret Paule Sybille.jpg": "Dna. Paule Sybille",
+  "2. Cronica Festival Paule Sybille_1930.jpg": "Minunea dansului, ziarul Adevărul, pag. 3, Joi 17 Aprilie 1930."
+}
+```
 
 ### Cum adaugi/modifici un artist, un spectacol, ș.a.m.d.?
 
